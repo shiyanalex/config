@@ -98,6 +98,9 @@ temp() {
   }'
 }
 
+# ZSH Prompt
+PS1='%F{cyan}%(4~|…/%3~|%~)%f %# '
+
 # Completions & Plugins (прямой source)
 fpath=(/usr/local/share/zsh-completions $fpath)
 autoload -Uz compinit && compinit
