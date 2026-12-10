@@ -1,5 +1,7 @@
 # Ghostty
-source "${GHOSTTY_RESOURCES_DIR}/shell-integration/zsh/ghostty-integration"
+if [[ -n "$GHOSTTY_RESOURCES_DIR" ]]; then
+  source "${GHOSTTY_RESOURCES_DIR}/shell-integration/zsh/ghostty-integration"
+fi
 
 # Environment
 export EDITOR="nvim"
