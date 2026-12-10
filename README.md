@@ -1,7 +1,7 @@
 
 # My Setup
 - Terminal: Ghostty
-- Shell: Fish
+- Shell: ZSH
 - File Manager: Yazi
 - Text Editor: Neovim + NVChad + :TSInstall cpp
 
