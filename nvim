@@ -41,3 +41,4 @@ vim.opt.shiftwidth = 4
 vim.opt.softtabstop = 4
 vim.opt.guicursor = "n-v-c-sm:ver25,i-ci-ve:ver25,r-cr-o:ver25"
 vim.opt.virtualedit = "onemore"
+vim.keymap.set("v", "<BS>", '"_x', { desc = "Delete selection with Backspace" })
