@@ -9,6 +9,15 @@ export VISUAL="nvim"
 export CLICOLOR=1
 WORDCHARS=${WORDCHARS//\/}
 
+export PATH="/Library/Frameworks/Python.framework/Versions/3.11/bin:$PATH"
+
+# pnpm
+export PNPM_HOME="$HOME/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+
 # Aliases
 alias E='exit'
 alias vim='nvim'
@@ -88,9 +97,6 @@ temp() {
       }
   }'
 }
-
-# ZSH Prompt
-source /usr/local/share/powerlevel10k/powerlevel10k.zsh-theme
 
 # Completions & Plugins (прямой source)
 fpath=(/usr/local/share/zsh-completions $fpath)

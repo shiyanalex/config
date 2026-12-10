@@ -1,4 +1,3 @@
-
 # My Setup
 - Terminal: Ghostty
 - Shell: ZSH
@@ -6,16 +5,11 @@
 - Text Editor: Neovim + NVChad + :TSInstall cpp
 
 ## ZSH Configuration
-1. In `~/.zshrc` only code below and trash from prompt setup
+1. Copy `zsh/zshrc` to `~/.zshrc`:
     ```sh
-    source ~/.config/zsh/zshrc
+    cp zsh/zshrc ~/.zshrc
     ```
-2. Some handy things:
+2. Install completions and plugins:
     ```sh
     brew install zsh-completions zsh-autosuggestions zsh-syntax-highlighting
-    ```
-3. Powerlevel10k prompt:
-    ```sh
-    brew install powerlevel10k
-    echo "source $(brew --prefix)/share/powerlevel10k/powerlevel10k.zsh-theme" >> ~/.zshrc
     ```
